@@ -37,9 +37,7 @@ Adrianne D. Gladden, Leo K. Westgard, Rachel A. Tam, Martin C. Ugbala, Kap Sum F
 - Adjusted odds ratio and confidence interval estimation
 - Institution-stratified analyses
 - Interaction testing
-- Multiple imputation
 - Missing-data sensitivity analyses
-- Geospatial analysis and socioeconomic data linkage
 - Data visualization and manuscript figure and table generation
 
 ## Computational Tools
@@ -56,7 +54,6 @@ Adrianne D. Gladden, Leo K. Westgard, Rachel A. Tam, Martin C. Ugbala, Kap Sum F
 - sf
 - gt
 - patchwork
-- High-performance computing (HPC)
 
 ## Key Findings
 
